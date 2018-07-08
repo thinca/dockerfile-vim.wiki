@@ -1,4 +1,4 @@
-Some versions are not available because can't build.
+Some versions are not available because they can't build.
 
 | Version               | Cause                                                   |
 | --------------------- | ------------------------------------------------------- |
